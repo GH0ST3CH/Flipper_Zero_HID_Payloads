@@ -1,0 +1,11 @@
+REM Force Quit application for MacOS
+REM by GH0ST3CH
+REM Adjust delays as you see fit.
+
+GUI ALT ESC
+DELAY 500
+ENTER
+DELAY 100
+ENTER
+DELAY 100
+GUI w

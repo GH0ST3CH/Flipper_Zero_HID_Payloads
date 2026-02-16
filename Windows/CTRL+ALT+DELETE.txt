@@ -1,0 +1,4 @@
+REM Control + Alt + Delete key combo for Windows
+REM by GH0ST3CH
+
+CONTROL ALT DELTE

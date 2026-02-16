@@ -1,0 +1,4 @@
+REM Lock for Windows
+REM by GH0ST3CH
+
+GUI l

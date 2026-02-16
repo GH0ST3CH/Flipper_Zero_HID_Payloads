@@ -1,0 +1,4 @@
+REM Close tab/window for MacOS
+REM by GH0ST3CH
+
+GUI w

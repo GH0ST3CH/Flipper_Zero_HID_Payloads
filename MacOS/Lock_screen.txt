@@ -1,0 +1,4 @@
+REM Lock screen for MacOS
+REM by GH0ST3CH
+
+GUI CONTROL q

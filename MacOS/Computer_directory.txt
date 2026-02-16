@@ -1,0 +1,7 @@
+REM Open Computer shortcut for MacOS
+REM by GH0ST3CH
+REM This also opens Colors if executed while a Window is open and active.
+REM To open Computer directory, must be executed from desktop.
+
+
+GUI SHIFT c

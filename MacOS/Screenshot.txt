@@ -1,0 +1,4 @@
+REM Screenshot for MacOS
+REM by GH0ST3CH
+
+GUI SHIFT 3

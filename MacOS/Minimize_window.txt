@@ -1,0 +1,4 @@
+REM Minimize window for MacOS
+REM by GH0ST3CH
+
+GUI m

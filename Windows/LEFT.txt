@@ -1,0 +1,4 @@
+REM Left key for Windows
+REM by GH0ST3CH
+
+LEFT

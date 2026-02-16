@@ -1,0 +1,4 @@
+REM Up key for Windows
+REM by GH0ST3CH
+
+UP
